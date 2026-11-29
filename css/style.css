@@ -1,0 +1,101 @@
+body {
+    background-color: #ecf0f5;
+    font-size: 13px;
+    color: #2c3e50;
+}
+.navbar-simat {
+    background: linear-gradient(90deg, #004a87 0%, #0062b3 100%);
+    border-bottom: 2px solid #003866;
+}
+.sidebar-simat {
+    width: 230px;
+    min-width: 230px;
+    background-color: #003b6f;
+    color: #fff;
+    min-height: calc(100vh - 44px);
+}
+.sidebar-simat .sidebar-heading {
+    background-color: #00294d;
+    color: #9ec5eb;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.6px;
+    padding: 8px 14px;
+    text-transform: uppercase;
+}
+.sidebar-simat a {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: #e6f0fa;
+    text-decoration: none;
+    padding: 8px 14px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.07);
+    font-size: 13px;
+}
+.sidebar-simat a:hover {
+    background-color: #00569c;
+    color: #fff;
+}
+.sidebar-simat a.active {
+    background-color: #0069bd;
+    color: #fff;
+    font-weight: 600;
+    border-left: 4px solid #ffc107;
+}
+.card {
+    border-radius: 3px;
+    border: 1px solid #d2d6de;
+    border-top: 3px solid #00569c;
+    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.06);
+}
+.card-header {
+    background-color: #ffffff;
+    border-bottom: 1px solid #e9ecef;
+    padding: 8px 12px;
+    font-size: 13.5px;
+}
+.info-box {
+    display: flex;
+    align-items: center;
+    background: #fff;
+    border: 1px solid #d2d6de;
+    border-radius: 3px;
+    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.06);
+    overflow: hidden;
+}
+.info-box-icon {
+    width: 64px;
+    min-width: 64px;
+    height: 68px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 24px;
+    color: #fff;
+}
+.info-box-content {
+    padding: 8px 12px;
+}
+.table thead th {
+    background-color: #00569c !important;
+    color: #ffffff !important;
+    font-weight: 600;
+    border-color: #00447c !important;
+    vertical-align: middle;
+}
+.btn, .form-control, .form-select, .badge {
+    border-radius: 3px;
+}
+@media print {
+    .navbar-simat, .sidebar-simat, .no-print, footer {
+        display: none !important;
+    }
+    body {
+        background-color: #fff !important;
+    }
+    .card {
+        border: 1px solid #999 !important;
+        box-shadow: none !important;
+    }
+}
